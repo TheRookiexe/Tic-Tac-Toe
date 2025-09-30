@@ -47,6 +47,16 @@ const gameController = (function() {
 })
 
 
+const cells = document.querySelectorAll('.grid');
+
+cells.forEach(cell => {
+    addEventListener('click', (e)=>{
+        const index = e.target.dataset.index;
+        console.log(index);
+        gameController.playRound(Number(index));
+    });
+});
+
 const displayController = (function() {
 
 })
