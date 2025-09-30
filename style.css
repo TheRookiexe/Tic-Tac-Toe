@@ -3,7 +3,28 @@
     padding: 0px;
 }
 
+@font-face {
+    font-family: 'Retro font';
+    src: url('assets/Retro\ Gaming.ttf');
+}
+
 body{
     background-color: beige;
-    
+    font-family: 'Retro font', cursive;
+    font-size: 30px;
+    display: flex;
+}
+
+.header {
+    flex: 1;
+    background-color: chartreuse;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 70px;
+    font-weight: bold;
 }
