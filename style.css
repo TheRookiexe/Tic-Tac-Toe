@@ -13,6 +13,9 @@ body{
     font-family: 'Retro font', cursive;
     font-size: 30px;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 80px;
 }
 
 .header {
@@ -28,3 +31,29 @@ body{
     font-size: 70px;
     font-weight: bold;
 }
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.board {
+    background-color: white;
+    height: 600px;
+    width: 600px;
+    grid-column-start: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    border: 5px gray solid;
+    border-radius: 15px;
+    box-shadow: 0 6px 8px black;
+}
+
+.grid {
+    margin: 6px;
+    background-color: antiquewhite;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px gray;
+}
+

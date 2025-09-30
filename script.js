@@ -24,7 +24,29 @@ const  gameBoard = (function() {
     return {setCell, getCell, getBoard, resetBoard};
 })();
 
-const player = (name, marker) => {
+const Player = (name, marker) => {
     return {name, marker};
 }
 
+const gameController = (function() {
+    const playerX = Player('player X', 'X');
+    const playerO = Player('playerO', 'O');
+    currPlayer = playerX;
+    gameOver = false;
+
+    function playRound(index) {
+        const board = gameBoard.getBoard();
+        if(gameOver || board[index]!=="") return;
+
+        gameBoard.setCell(index, currPlayer.marker);
+    }
+
+    function switchPlayer() {
+        
+    }
+})
+
+
+const displayController = (function() {
+
+})
