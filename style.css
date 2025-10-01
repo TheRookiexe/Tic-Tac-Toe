@@ -57,3 +57,6 @@ body{
     box-shadow: 0 4px 6px gray;
 }
 
+.x-clicked {
+    background-color: rgb(0, 219, 164);
+}
